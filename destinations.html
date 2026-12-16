@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Destinations | Wanderlust Pakistan</title>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="js/script.js" defer></script>
+  <style>
+    .sub-hero {
+      background: linear-gradient(rgba(10, 25, 35, 0.72), rgba(10, 25, 35, 0.82)),
+                  url('images/pakistan.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 130px 20px 80px;
+    }
+    .sub-hero h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin: 12px 0; }
+    .sub-hero p { max-width: 650px; margin: 0 auto; opacity: 0.9; font-size: 1.05rem; }
+    .dest-wrap { max-width: 1140px; margin: 60px auto; padding: 0 24px; }
+    .dest-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 28px; }
+    .dest-card { background: #fff; border-radius: 16px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,0.08); display: flex; flex-direction: column; transition: transform 0.3s ease; }
+    .dest-card:hover { transform: translateY(-6px); }
+    .dest-card img { width: 100%; height: 220px; object-fit: cover; }
+    .dest-body { padding: 22px; flex-grow: 1; display: flex; flex-direction: column; }
+    .dest-loc { font-size: 0.8rem; font-weight: 700; letter-spacing: 1px; color: #0e7490; text-transform: uppercase; margin-bottom: 6px; }
+    .dest-body h3 { font-family: 'Playfair Display', serif; font-size: 1.45rem; margin-bottom: 10px; color: #0f172a; }
+    .dest-body p { font-size: 0.95rem; line-height: 1.6; color: #475569; margin-bottom: 18px; flex-grow: 1; }
+    .dest-btn { display: inline-block; text-align: center; background: #0e7490; color: #fff; padding: 11px 18px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: background 0.3s ease; }
+    .dest-btn:hover { background: #155e75; }
+  </style>
+</head>
+<body>
+
+  <!-- Header & Navbar -->
+  <header class="header">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="images/wanderlust-logo.png" alt="Wanderlust logo">
+        <span>WANDERLUST<small>PAKISTAN</small></span>
+      </a>
+      <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+      <ul id="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a class="active" href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="packages.html">Packages ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Banner -->
+    <section class="sub-hero">
+      <div class="eyebrow"><b></b> YOUR COUNTRY, YOUR ADVENTURE</div>
+      <h1>Popular <em>Destinations</em></h1>
+      <p>From majestic northern peaks to historic cultural capitals—discover Pakistan's finest places to visit.</p>
+    </section>
+
+    <!-- Destination Cards -->
+    <section class="dest-wrap">
+      <div class="dest-grid">
+        <article class="dest-card">
+          <img src="images/hunza.jpg" alt="Hunza Valley">
+          <div class="dest-body">
+            <span class="dest-loc">Gilgit-Baltistan, Pakistan</span>
+            <h3>Hunza Valley</h3>
+            <p>Surrounded by snow-capped Rakaposhi peaks, crystal-blue Attabad Lake, and historic Baltit Fort.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <img src="images/pakistan.jpg" alt="Lahore">
+          <div class="dest-body">
+            <span class="dest-loc">Punjab, Pakistan</span>
+            <h3>Lahore</h3>
+            <p>The cultural heart of Pakistan, home to Badshahi Mosque, Lahore Fort, and vibrant food streets.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <img src="images/passu-valley-hunza-valley (1).jpg" alt="Islamabad">
+          <div class="dest-body">
+            <span class="dest-loc">Federal Capital, Pakistan</span>
+            <h3>Islamabad</h3>
+            <p>Lush green Margalla Hills, iconic Faisal Mosque, Daman-e-Koh viewpoints, and serene lakes.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <img src="images/Skardu Shangrila Pakistan.jfif" alt="Karachi">
+          <div class="dest-body">
+            <span class="dest-loc">Sindh, Pakistan</span>
+            <h3>Karachi</h3>
+            <p>The City of Lights by the Arabian Sea—featuring Clifton Beach, Mazar-e-Quaid, and coastal sunsets.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <img src="images/pakistan.jpg" alt="Peshawar">
+          <div class="dest-body">
+            <span class="dest-loc">Khyber Pakhtunkhwa, Pakistan</span>
+            <h3>Peshawar</h3>
+            <p>One of South Asia's oldest living cities, celebrated for Qissa Khwani Bazaar and Mughal heritage.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+
+        <article class="dest-card">
+          <img src="images/skardu.jfif" alt="Skardu Valley">
+          <div class="dest-body">
+            <span class="dest-loc">Gilgit-Baltistan, Pakistan</span>
+            <h3>Skardu &amp; Shangrila</h3>
+            <p>Gateway to K2, featuring Lower Kachura Lake, Deosai Plains, and dramatic mountain landscapes.</p>
+            <a class="dest-btn" href="packages.html">View Packages ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="images/wanderlust-logo.png" alt=""><span>WANDERLUST<small>PAKISTAN</small></span></a>
+        <p>Explore Pakistan with us.<br>Discover more than just a destination.</p>
+      </div>
+      <div><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a></div>
+      <div><h3>Discover</h3><a href="gallery.html">Gallery</a><a href="blog.html">Travel Blog</a><a href="contact.html">Contact Us</a></div>
+      <div><h3>Let's get you going</h3><p>Every great journey begins with one little step.</p><a class="cyan" href="destinations.html">Find your next stop ↗</a></div>
+    </div>
+    <div class="copyright"><span>© <b id="year"></b> Wanderlust Pakistan. All rights reserved.</span><span>MADE WITH ♥ FOR PAKISTAN</span></div>
+  </footer>
+
+</body>
+</html>

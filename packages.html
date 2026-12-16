@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Travel Packages | Wanderlust Pakistan</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<!-- Header -->
+<header class="header">
+    <nav class="nav">
+        <a class="brand" href="index.html">
+            <img src="images/wanderlust-logo.png" alt="Wanderlust logo">
+            <span>WANDERLUST<small>PAKISTAN</small></span>
+        </a>
+
+        <button class="menu" id="menu">
+            <i></i><i></i><i></i>
+        </button>
+
+        <ul id="links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a class="active" href="packages.html">Packages</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a class="nav-cta" href="destinations.html">Explore ↗</a>
+    </nav>
+</header>
+
+<main>
+    <!-- Banner -->
+    <section class="sub-hero">
+        <div class="eyebrow"><b></b> CURATED TOURS</div>
+        <h1>Travel <em>Packages</em></h1>
+        <p>Choose from our carefully designed tour packages across Pakistan's top destinations.</p>
+    </section>
+
+    <!-- Packages Grid (Exact 6 Cities with 100% Working Local Images) -->
+    <section class="packages-wrap">
+        <div class="package-grid">
+
+            <!-- 1. Hunza Valley -->
+            <div class="package-card">
+                <img src="images/hunza.jpg" alt="Hunza Valley">
+                <div class="package-info">
+                    <h2>Hunza Valley & Attabad Escape</h2>
+                    <p>5 Days / 4 Nights • Gilgit-Baltistan</p>
+                    <h3>PKR 35,000 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d1')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d1">
+                        Includes luxury AC transport, 4-night deluxe hotel stay, daily breakfast, and guided visits to Karimabad, Baltit Fort & Attabad Lake.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Lahore -->
+            <div class="package-card">
+                <img src="images/pakistan.jpg" alt="Lahore">
+                <div class="package-info">
+                    <h2>Lahore Heritage & Food Tour</h2>
+                    <p>3 Days / 2 Nights • Punjab</p>
+                    <h3>PKR 18,000 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d2')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d2">
+                        Includes 3-star hotel stay, breakfast, guided visits to Badshahi Mosque, Lahore Fort, Minar-e-Pakistan, and Old Lahore Food Street dinner.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Islamabad -->
+            <div class="package-card">
+                <img src="images/passu-valley-hunza-valley (1).jpg" alt="Islamabad">
+                <div class="package-info">
+                    <h2>Islamabad & Margalla Retreat</h2>
+                    <p>3 Days / 2 Nights • Federal Capital</p>
+                    <h3>PKR 20,000 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d3')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d3">
+                        Includes private city transport, boutique hotel stay, breakfast, and tours of Faisal Mosque, Daman-e-Koh, Rawal Lake & Pakistan Monument.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Karachi -->
+            <div class="package-card">
+                <img src="images/Skardu Shangrila Pakistan.jfif" alt="Karachi">
+                <div class="package-info">
+                    <h2>Karachi City & Coastal Experience</h2>
+                    <p>3 Days / 2 Nights • Sindh</p>
+                    <h3>PKR 22,000 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d4')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d4">
+                        Includes hotel accommodation, breakfast, guided visits to Mazar-e-Quaid, Mohatta Palace, Clifton Beach & sunset cruise at Manora.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Peshawar -->
+            <div class="package-card">
+                <img src="images/pakistan.jpg" alt="Peshawar">
+                <div class="package-info">
+                    <h2>Peshawar Historic & Cultural Trip</h2>
+                    <p>3 Days / 2 Nights • Khyber Pakhtunkhwa</p>
+                    <h3>PKR 19,500 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d5')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d5">
+                        Includes comfortable hotel stay, breakfast, traditional Chapli Kabab feast, and guided visits to Mahabat Khan Mosque, Bala Hisar Fort & Qissa Khwani Bazaar.
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Skardu & Shangrila -->
+            <div class="package-card">
+                <img src="images/skardu.jfif" alt="Skardu & Shangrila">
+                <div class="package-info">
+                    <h2>Skardu & Shangrila Resort Tour</h2>
+                    <p>6 Days / 5 Nights • Gilgit-Baltistan</p>
+                    <h3>PKR 45,000 / person</h3>
+                    <button class="details-btn" onclick="toggleDetails('d6')">View Details</button>
+                    <a href="contact.html" class="details-btn" style="display:inline-block; margin-left:6px;">Book Now ↗</a>
+                    <div class="package-details" id="d6">
+                        Includes private Prado/Coaster transport, 5-night resort stay, daily breakfast, and tours of Shangrila Resort, Upper Kachura Lake & Deosai Plains.
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+</main>
+
+<!-- Footer -->
+<footer>
+    <div class="footer-grid">
+        <div class="footer-brand">
+            <a class="brand" href="index.html">
+                <img src="images/wanderlust-logo.png" alt="">
+                <span>WANDERLUST<small>PAKISTAN</small></span>
+            </a>
+            <p>Explore Pakistan with us.<br>Discover more than just a destination.</p>
+        </div>
+
+        <div>
+            <h3>Explore</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="destinations.html">Destinations</a>
+            <a href="packages.html">Packages</a>
+        </div>
+
+        <div>
+            <h3>Discover</h3>
+            <a href="gallery.html">Gallery</a>
+            <a href="blog.html">Travel Blog</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div>
+            <h3>Let's get you going</h3>
+            <p>Every great journey begins with one little step.</p>
+            <a class="cyan" href="destinations.html">Find your next stop ↗</a>
+        </div>
+    </div>
+
+    <div class="copyright">
+        <span>© <b id="year"></b> Wanderlust Pakistan. All rights reserved.</span>
+        <span>MADE WITH ♥ FOR PAKISTAN</span>
+    </div>
+</footer>
+
+<script>
+    function toggleDetails(id) {
+        const el = document.getElementById(id);
+        el.style.display = (el.style.display === 'block') ? 'none' : 'block';
+    }
+</script>
+
+</body>
+</html>

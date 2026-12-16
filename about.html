@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Us | Wanderlust Pakistan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+  <style>
+    .sub-hero {
+      background: linear-gradient(rgba(10, 25, 35, 0.72), rgba(10, 25, 35, 0.82)),
+                  url('https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/Faisal_Mosqu.jpg/960px-Faisal_Mosqu.jpg') center/cover no-repeat;
+      color: #fff;
+      text-align: center;
+      padding: 130px 20px 80px;
+    }
+    .sub-hero h1 { font-family: 'Playfair Display', serif; font-size: 2.8rem; margin: 12px 0; }
+    .sub-hero p { max-width: 650px; margin: 0 auto; opacity: 0.9; font-size: 1.05rem; }
+    .about-wrap { max-width: 1140px; margin: 60px auto; padding: 0 24px; }
+    .story-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; align-items: center; margin-bottom: 65px; }
+    .story-grid img { width: 100%; border-radius: 16px; box-shadow: 0 12px 30px rgba(0,0,0,0.12); }
+    .story-text h2 { font-family: 'Playfair Display', serif; font-size: 2.1rem; margin: 10px 0 16px; color: #0f172a; }
+    .story-text p { margin-bottom: 14px; line-height: 1.7; color: #334155; }
+    .mv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+    .mv-card { background: #fff; padding: 30px; border-radius: 16px; box-shadow: 0 6px 22px rgba(0,0,0,0.06); border-top: 4px solid #0e7490; }
+    .mv-card h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 10px; color: #0e7490; }
+    .mv-card p { line-height: 1.65; color: #334155; }
+  </style>
+</head> 
+<body>
+
+  <!-- Maryam's Exact Header & Navbar -->
+  <header class="header">
+    <nav class="nav">
+      <a class="brand" href="index.html">
+        <img src="images/wanderlust-logo.png" alt="Wanderlust logo">
+        <span>WANDERLUST<small>PAKISTAN</small></span>
+      </a>
+      <button class="menu" id="menu" aria-label="Toggle menu" aria-expanded="false"><i></i><i></i><i></i></button>
+      <ul id="links">
+        <li><a href="index.html">Home</a></li>
+        <li><a class="active" href="about.html">About Us</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="packages.html">Packages</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="destinations.html">Explore ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Banner -->
+    <section class="sub-hero">
+      <div class="eyebrow"><b></b> OUR STORY &amp; PURPOSE</div>
+      <h1>About <em>Wanderlust Pakistan</em></h1>
+      <p>Connecting travelers with the breathtaking valleys, rich heritage, and warm hospitality of Pakistan.</p>
+    </section>
+
+    <!-- Story Section -->
+    <section class="about-wrap">
+      <div class="story-grid">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/An_evening_view_of_Mazar-e-Iqbal.jpg/960px-An_evening_view_of_Mazar-e-Iqbal.jpg" alt="Heritage of Pakistan">
+        <div class="story-text">
+          <label>✦ &nbsp; WHO WE ARE</label>
+          <h2>From the heart of Pakistan <em>to your heart.</em></h2>
+          <p><strong>Wanderlust Pakistan</strong> is a travel and tourism platform created to showcase the diverse beauty of Pakistan—from snow-capped northern peaks and turquoise alpine lakes to centuries-old Mughal architecture and vibrant coastal cities.</p>
+          <p>We provide curated destination guides, affordable tour packages, and inspiring travel stories so every traveler can explore with ease and confidence.</p>
+          <a class="button" href="destinations.html">Explore Destinations <strong>↗</strong></a>
+        </div>
+      </div>
+
+      <!-- Mission, Vision & Services -->
+      <div class="mv-grid">
+        <div class="mv-card">
+          <h3>Our Mission</h3>
+          <p>To make discovering Pakistan simple, inspiring, and accessible by providing authentic destination guides and well-planned travel experiences.</p>
+        </div>
+        <div class="mv-card">
+          <h3>Our Vision</h3>
+          <p>To become Pakistan's favorite digital travel companion, promoting cultural pride, sustainable tourism, and unforgettable journeys.</p>
+        </div>
+        <div class="mv-card">
+          <h3>Travel Services</h3>
+          <p>We offer detailed destination overviews, customized holiday packages, curated photo galleries, and practical tips for solo and family travelers.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Maryam's Exact Footer -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="index.html"><img src="images/wanderlust-logo.png" alt=""><span>WANDERLUST<small>PAKISTAN</small></span></a>
+        <p>Explore Pakistan with us.<br>Discover more than just a destination.</p>
+      </div>
+      <div><h3>Explore</h3><a href="index.html">Home</a><a href="about.html">About Us</a><a href="destinations.html">Destinations</a><a href="packages.html">Packages</a></div>
+      <div><h3>Discover</h3><a href="gallery.html">Gallery</a><a href="blog.html">Travel Blog</a><a href="contact.html">Contact Us</a></div>
+      <div><h3>Let's get you going</h3><p>Every great journey begins with one little step.</p><a class="cyan" href="destinations.html">Find your next stop ↗</a></div>
+    </div>
+    <div class="copyright"><span>© <b id="year"></b> Wanderlust Pakistan. All rights reserved.</span><span>MADE WITH ♥ FOR PAKISTAN</span></div>
+  </footer>
+
+</body>
+</html>
